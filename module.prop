@@ -1,0 +1,6 @@
+id=mouse_middle_fix
+name=Mouse Middle Button Fix
+version=1.3
+versionCode=4
+author=zyt
+description=🟢 中键修复已开启：标准中键，不触发返回
